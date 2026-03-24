@@ -1,0 +1,10 @@
+# BCSFE Discord Bot 依存パッケージ
+
+# Discord Bot ライブラリ
+discord.py>=2.3.0
+
+# BCSFE セーブエディタ
+bcsfe>=2.0.0
+
+# 環境変数管理
+python-dotenv>=1.0.0
